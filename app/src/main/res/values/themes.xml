@@ -1,0 +1,7 @@
+<resources>
+    <style name="Theme.LocalTunnelVPN" parent="Theme.Material3.Dark.NoActionBar">
+        <item name="colorPrimary">#FF9800</item>
+        <item name="colorOnPrimary">#121417</item>
+        <item name="android:statusBarColor">#121417</item>
+    </style>
+</resources>
